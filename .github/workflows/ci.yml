@@ -115,6 +115,7 @@ jobs:
         with:
           repository: ${{ env.GITOPS_REPO }}
           token: ${{ secrets.GITOPS_REPO_TOKEN }}
+          persist-credentials: false
           path: gitops
 
       - name: Set image tag, commit & push
