@@ -121,7 +121,7 @@ jobs:
         if: steps.token.outputs.ok == 'true'
         working-directory: gitops
         run: |
-          TAG="sha-${GITHUB_SHA::7}"
+          TAG="sha-${GITHUB_SHA::8}"
           export IMAGE TAG
 
           yq -i '(.images[] | select(.name == strenv(IMAGE))).newTag = strenv(TAG)' "${APP_DIR}/kustomization.yaml"
