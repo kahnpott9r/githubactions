@@ -23,10 +23,11 @@
   "engines": {
     "node": ">=20"
   },
-  "dependencies": {},
+  "dependencies": {
+    "express": "^4.19.2"
+  },
   "devDependencies": {
     "eslint": "^9.17.0",
-    "express": "^4.19.2",
     "nodemon": "^3.1.0"
   }
 }
