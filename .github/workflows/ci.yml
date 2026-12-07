@@ -139,7 +139,7 @@ jobs:
             -m "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
 
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin HEAD:main && break
+            git pull --rebase origin main && git push origin HEAD:develop && break
             echo "Push thất bại (lần $i), thử lại..."
             sleep $((i * 3))
           done
