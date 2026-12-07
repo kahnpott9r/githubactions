@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Cài dependencies trước để tận dụng cache của Docker layer
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev
+RUN npm ci --omit=dev --no-audit --no-fund
 
 COPY src ./src
 COPY public ./public
