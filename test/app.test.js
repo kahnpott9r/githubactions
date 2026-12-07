@@ -37,8 +37,8 @@ test('GET /api/health trả về status ok', async () => {
   const { res, body } = await json('/api/health');
 
   assert.equal(res.status, 200);
-  assert.equal(body.status, 'ok');
-  assert.equal(typeof body.uptimeSeconds, 'number');
+  assert.equal(body.data.status, 'ok');
+  assert.equal(typeof body.data.uptimeSeconds, 'number');
 });
 
 test('GET /api/info trả về thông tin build', async () => {

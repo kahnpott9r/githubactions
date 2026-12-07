@@ -15,7 +15,7 @@ const server = app.listen(0, async () => {
     const res = await fetch(url);
     const body = await res.json();
 
-    if (!res.ok || body.status !== 'ok') {
+    if (!res.ok || body.data?.status !== 'ok') {
       throw new Error(`Health check thất bại: HTTP ${res.status} - ${JSON.stringify(body)}`);
     }
 
