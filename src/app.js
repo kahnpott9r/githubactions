@@ -47,11 +47,9 @@ function getBuildInfo() {
 
 app.get('/api/health', (req, res) => {
   res.json({
-    data: {
-      status: 'ok',
-      uptimeSeconds: Math.floor((Date.now() - startedAt) / 1000),
-      timestamp: new Date().toISOString(),
-    },
+    status: 'ok',
+    uptimeSeconds: Math.floor((Date.now() - startedAt) / 1000),
+    timestamp: new Date().toISOString(),
   });
 });
 
